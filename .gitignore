@@ -1,0 +1,15 @@
+node_modules/
+target/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+*.env
+*.sqlite*
+*.db
+*.jsonl
+!fixtures/sample-runs.jsonl
+tracebench-backup*.json
+tracebench-results*.json
+src-tauri/gen/
+.DS_Store
